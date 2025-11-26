@@ -1,0 +1,158 @@
+/* ===== إعدادات عامة ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #74ebd5, #ACB6E5);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    color: #333;
+}
+
+/* ===== الحاوية الرئيسية ===== */
+.container {
+    background: rgb(164, 202, 246);
+    padding: 40px 35px;
+    border-radius: 25px;
+    box-shadow: 0 10px 35px rgba(0,0,0,0.12);
+    width: 100%;
+    max-width: 450px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.container:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px rgba(0,0,0,0.18);
+}
+
+/* ===== العناوين ===== */
+h2 {
+    margin-bottom: 25px;
+    color: #222;
+    font-weight: 700;
+    font-size: 28px;
+}
+
+/* ===== حقول الإدخال مع رموز ===== */
+.input-group {
+    position: relative;
+}
+
+.input-group input,
+.input-group select,
+.input-group input[type="file"] {
+    width: 100%;
+    padding: 14px 40px 14px 14px; /* مساحة للأيقونة */
+    border: 1px solid #ccc;
+    border-radius: 12px;
+    font-size: 15px;
+    outline: none;
+    transition: border 0.3s, box-shadow 0.3s;
+}
+
+.input-group i {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #3498db;
+    font-size: 16px;
+}
+
+input:focus, select:focus {
+    border-color: #3498db;
+    box-shadow: 0 0 8px rgba(52,152,219,0.3);
+}
+
+/* ===== الأزرار ===== */
+button {
+    background: linear-gradient(135deg, #ff4040, #2575fc);
+    color: #fff;
+    font-weight: 600;
+    padding: 16px 25px;
+    border-radius: 50px;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.15);
+    transition: transform 0.2s, box-shadow 0.2s, background 0.3s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+    background: linear-gradient(135deg, #2575fc, #6a11cb);
+}
+
+
+/* ===== الروابط ===== */
+a {
+    display: inline-block;
+    margin-top: 15px;
+    color: #2575fc;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+a:hover {
+    color: #6a11cb;
+    text-decoration: underline;
+}
+
+/* ===== الرسائل ===== */
+p {
+    color: #e74c3c;
+    font-size: 14px;
+    margin-top: 15px;
+}
+/* ===== النماذج ===== */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px; /* زيادة المسافة بين الحقول */
+}
+
+/* ===== حقول الإدخال مع رموز ===== */
+.input-group input,
+.input-group select,
+.input-group input[type="file"] {
+    width: 100%;
+    padding: 16px 45px 16px 15px; /* زيادة padding عمودي لإعطاء مساحة أكبر */
+    border: 1px solid #ccc;
+    border-radius: 12px;
+    font-size: 15px;
+    outline: none;
+    transition: border 0.3s, box-shadow 0.3s;
+}
+/* ===== زر العودة ===== */
+.back-btn {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    color: #6a11cb;
+    font-weight: 600;
+    text-decoration: none;
+    font-size: 16px;
+    background: #fff;
+    padding: 8px 12px;
+    border-radius: 8px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    transition: color 0.3s, transform 0.2s, box-shadow 0.3s;
+    z-index: 1000;
+}
+
+.back-btn i {
+    margin-right: 6px;
+}
+
+.back-btn:hover {
+    color: #2575fc;
+    transform: translateX(-3px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+}
